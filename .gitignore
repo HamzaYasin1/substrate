@@ -21,4 +21,3 @@ rls*.log
 **/hfuzz_target/
 **/hfuzz_workspace/
 .cargo/
-.gitignore
