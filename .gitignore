@@ -20,4 +20,3 @@ rls*.log
 .local
 **/hfuzz_target/
 **/hfuzz_workspace/
-.gitignore
