@@ -22,6 +22,4 @@ rls*.log
 **/hfuzz_workspace/
 .cargo/
 .cargo-remote.toml
-.gitignore
 node_modules
-config.bat
