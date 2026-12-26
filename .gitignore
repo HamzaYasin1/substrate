@@ -23,4 +23,3 @@ rls*.log
 .cargo/
 .cargo-remote.toml
 node_modules
-config.bat
