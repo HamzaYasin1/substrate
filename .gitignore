@@ -22,4 +22,3 @@ rls*.log
 **/hfuzz_workspace/
 .cargo/
 node_modules
-config.bat
